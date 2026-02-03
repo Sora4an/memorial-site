@@ -1,0 +1,24 @@
+.profile-page {
+    min-height: 100vh;
+    background-color: #f8fafc;
+    color: #222;
+  }
+  
+  /* Когда карточка и навигация сжаты и зафиксированы */
+  .profile-page--condensed {
+    padding-top: 110px; /* место под фиксированную карточку (60px) + nav (50px) */
+  }
+  
+  .profile-page__content {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 40px 16px 80px;
+  }
+  
+  .profile-page__quote {
+    margin-top: 80px;
+    text-align: center;
+    font-size: 28px;
+    line-height: 1.5;
+    color: #7b8a9c;
+  }

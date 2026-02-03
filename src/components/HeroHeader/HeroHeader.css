@@ -1,0 +1,32 @@
+/* Фон с облаками - статичный, фиксированной высоты, не меняется при скролле */
+.hero-header {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+  }
+
+  /* лёгкий фейд внизу облаков, чтобы плавно перейти в белый фон страницы */
+  .hero-header::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    height: 20px;
+    pointer-events: none;
+    background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 1) 100%
+    );
+  }
+  
+  /* фон с облаками */
+  .hero-header__background {
+    position: absolute;
+    inset: 0;
+    background-image: url("/img/sky-rays.jpg"); /* только картинка, без перекрывающего градиента */
+    background-size: cover;
+    background-position: center;
+  }
